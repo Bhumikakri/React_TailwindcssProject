@@ -75,21 +75,22 @@ const About = () => {
                         initial={{ opacity: 0 }}
                         whileInView={{ opacity: 1 }}
                         transition={{ delay: 0.7, duration: 0.8 }}
-                        viewport={{ once:true}}
+                        viewport={{ once: true }}
                     >
                         Whether you're celebrating a milestone or seeking everyday elegance, our
                         jewellery ensures that every moment becomes extraordinary.
                     </motion.p>
 
-                    <motion.button
-                        whileHover={{ scale: 1.05 }}
-                        whileTap={{ scale: 0.95 }}
-                        className="mt-6 bg-gradient-to-r from-[#b8860b] to-[#e0b94d] text-white font-semibold py-3 px-8 rounded-full shadow-md transition-all duration-300 hover:from-[#a67c00] hover:to-[#d4aa2c] hover:shadow-[0_4px_15px_rgba(184,134,11,0.4)]"
-                    >
-                        <Link to="/products" className=" text-blue-50 no-underline">
+                    <Link to="/products" className=" text-blue-50 no-underline">
+                        <motion.button
+                            whileHover={{ scale: 1.05 }}
+                            whileTap={{ scale: 0.95 }}
+                            className="mt-6 bg-gradient-to-r from-[#b8860b] to-[#e0b94d] text-white font-semibold py-3 px-8 rounded-full shadow-md transition-all duration-300 hover:from-[#a67c00] hover:to-[#d4aa2c] hover:shadow-[0_4px_15px_rgba(184,134,11,0.4)]"
+                        >
                             Explore Our Collection
-                        </Link>
-                    </motion.button>
+
+                        </motion.button>
+                    </Link>
                 </div>
             </motion.div>
 

@@ -108,7 +108,7 @@ const Home = () => {
                                 initial={{ opacity: 0, y: -40 }}
                                 animate={{ opacity: 1, y: 0 }}
                                 transition={{ delay: 0.2, duration: 1 }}
-                                
+
                             />
 
                             <motion.h1
@@ -129,15 +129,16 @@ const Home = () => {
                                 {slide.description}
                             </motion.p>
 
-                            <motion.button
-                                whileHover={{ scale: 1.05 }}
-                                whileTap={{ scale: 0.95 }}
-                                className="mt-4 bg-[#c29b4f] text-black font-semibold py-3 px-8 rounded-md text-base shadow-md hover:bg-white hover:text-[#5a1f2a] transition-all duration-300"
-                            >
-                                <Link to="/products" className="no-underline text-inherit">
+                            <Link to="/products" className="no-underline  text-inherit">
+                                <motion.button
+                                    whileHover={{ scale: 1.05 }}
+                                    whileTap={{ scale: 0.95 }}
+                                    className="mt-4 bg-[#c29b4f] text-black font-semibold py-3 px-8 rounded-md text-base shadow-md hover:bg-white hover:text-[#5a1f2a] transition-all duration-300"
+                                >
                                     Explore Collection
-                                </Link>
-                            </motion.button>
+
+                                </motion.button>
+                            </Link>
                         </div>
                     </motion.div>
                 ))}
